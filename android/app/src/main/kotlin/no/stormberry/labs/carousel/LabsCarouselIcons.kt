@@ -1,4 +1,4 @@
-// The 21 icons of the other apps are SunApp's generated drawables, copied byte for byte; "twinlit" is
+// The 20 icons of the other apps are SunApp's generated drawables, copied byte for byte; "twinlit" is
 // this app's own, written by android/tools/build-launcher-icon.py. The one file of the Labs carousel
 // that names this app's R class; every other carousel file is the same in every app.
 package no.stormberry.labs.carousel
@@ -10,7 +10,6 @@ import no.stormberry.twinlit.R
 @DrawableRes
 internal fun labsSwitcherIcon(slug: String): Int = when (slug) {
     "astro" -> R.drawable.labs_switcher_astro
-    "beer" -> R.drawable.labs_switcher_beer
     "check" -> R.drawable.labs_switcher_check
     "eclipse" -> R.drawable.labs_switcher_eclipse
     "eco" -> R.drawable.labs_switcher_eco

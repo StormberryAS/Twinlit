@@ -25,7 +25,7 @@ class LabsCarouselIconsTest {
             val file = TestFiles.require("${TestFiles.RES}/drawable/labs_switcher_${app.slug}.xml")
             assertTrue(file.name, file.length() > 0)
         }
-        assertEquals(22, LabsApp.entries.size)
+        assertEquals(21, LabsApp.entries.size)
     }
 
     @Test fun twinlitsCardIconIsTheLauncherIconsTile() {
